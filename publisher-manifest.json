@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "30369b6e8fa002f609f45460",
+  "owner": "bunoobu",
+  "repo": "page-ecadaf5ffcf5ff2fa78f1f51",
+  "title": "天梯云(TantiVpn)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ecadaf5ffcf5ff2fa78f1f51",
+      "a": "天梯云(TantiVpn)",
+      "b": "机场官网线路发布页",
+      "entity": "天梯云(TantiVpn)",
+      "brand": "天梯云(TantiVpn)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ac223831d8799d762afb8bf157da9abdc98813aa4a5837f5bb520a07817d5f1b",
+      "content": {
+        "primary_entity": "天梯云(TantiVpn)",
+        "keyword1": "天梯云(TantiVpn)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows 与 macOS 可安装 Clash Verge Rev，iOS 使用 Shadowrocket，Android 选 Clash Meta，路由器端适合 OpenClash。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "配置订阅开始体验",
+          "AI_DESCRIPTION": "，天梯云提供基础版、旗舰版与团队版三档方案，分别覆盖每月 100GB、300GB 与 1000GB 流量，支持 3 台、5 台与 20 台设备同时在线。旗舰版包含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，可按设备数量与用量节奏挑选。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，适合手机加笔记本两台设备日常使用；若同时用平板或电视，旗舰版 5 台设备更宽裕。",
+          "AI_FAQ_ANSWER_2": "年付比月付划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可优先考虑按年订阅。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中新建订阅，粘贴服务提供的订阅链接，更新后选择节点连接。不同客户端菜单名称略有差异，参照所用客户端文档操作。",
+          "AI_FAQ_ANSWER_4": "旗舰版适配 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，对延迟和带宽有更高要求时可选这两档。",
+          "AI_FAQ_ANSWER_5": "可以在旧设备退出登录或停止客户端连接，再在新设备导入订阅，即可把在线名额换到新设备使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "每月 100GB 够用吗，适合几台设备？",
+          "AI_FAQ_QUESTION_2": "按年付比按月付便宜多少？",
+          "AI_FAQ_QUESTION_3": "怎么把订阅导入客户端？",
+          "AI_FAQ_QUESTION_4": "哪个套餐适合游戏加速和流媒体？",
+          "AI_FAQ_QUESTION_5": "换设备后原来的设备还能用吗？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与订阅周期三个角度，帮您快速定位合适套餐。",
+          "AI_FEATURES_TITLE": "按需求选套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、支持 3 台设备，覆盖单人日常上网与轻度流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、支持 5 台设备，含 IPLC 专线游戏加速优化与全节点原生流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、支持 20 台设备，配 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "均衡进阶",
+          "AI_FEATURE_TITLE_3": "高用量团队",
+          "AI_GUIDE_INTRO": "三步完成套餐选择、设备适配与订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_HERO_INTRO": "天梯云提供基础版、旗舰版与团队版三档方案，按每月流量、同时在线设备数与线路类型区分，覆盖从个人日常到团队高用量的不同场景。您可先确认设备数量与用量，再对比套餐权益，最后在客户端中导入订阅使用。",
+          "AI_HERO_SUBTITLE": "三档套餐按需挑选",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，三档套餐可选",
+          "AI_HIGHLIGHT_2": "最多 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏加速线路",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月；按年付分别为 ¥150/年、¥350/年、¥850/年，流量与设备数随档位递增。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先看设备数量与每月用量，基础版 100GB/3 台，旗舰版 300GB/5 台，团队版 1000GB/20 台。",
+          "AI_STEP_TEXT_2": "确认当前设备系统需要哪种客户端，如 Windows 用 Clash Verge Rev，iOS 用 Shadowrocket。",
+          "AI_STEP_TEXT_3": "打开对应客户端，新建订阅并粘贴订阅链接，更新节点后选择线路连接。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "天梯云套餐选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gfmsfjr.cn",
+    "host": "gfmsfjr.cn"
+  },
+  "file_hashes": {
+    "index.html": "1cee5cb1e8ec37c485676b59abf189afeef605bbccdc1be93a7367972e1d7c80",
+    "sitemap.xml": "ce55672eaf8227ee73dd463ff614d9d43a6006a1be4dfc9c747a456291aaa48c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "19262927538e7cc7022a7c6687d87ebb74a8e419f8dec7b28daf1287f95bb19e",
+    "robots.txt": "1b00ffe5209b58584ce5f00e1b048bd654987e1a601472eb876bb6c65aa3b26a",
+    "81e21c22d39bc1678baa5b8fbae594cc.txt": "bcd7003a4fb5dd85bdade5e4c5ac22346e60edc27880c57f026e83879f5cb2b2"
+  },
+  "revision": "a184d271fbef4975e1bde5570e0348b2f1748673d410155b9d686fd8bddc21c8"
+}

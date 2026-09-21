@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gfmsfjr.cn/sitemap.xml
